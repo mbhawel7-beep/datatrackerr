@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Family Recharge Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Family Recharge Tracker</h1>
+            <p>Track validities and get alerts before data ends.</p>
+            <button id="dark-mode-toggle" class="dark-mode-btn">🌙 Dark Mode</button>
+        </header>
+
+        <div class="form-card">
+            <h3>Add New Recharge Record</h3>
+            <form id="recharge-form">
+                <input type="text" id="name" placeholder="Name (e.g., Mom)" required>
+                <input type="text" id="packName" placeholder="Pack Name (e.g., 1.5GB/Day)" required>
+                <input type="text" id="price" placeholder="Price (e.g., ₹719)" required>
+                <input type="number" id="validity" placeholder="Validity in Days (e.g., 84)" required>
+                <input type="datetime-local" id="date" required title="Recharge Date & Time">
+                <input type="text" id="custom" placeholder="Custom Note (Optional)">
+                <button type="submit">Save Record</button>
+            </form>
+        </div>
+
+        <div id="alerts-container"></div>
+
+        <div class="grid" id="tracker-grid"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
